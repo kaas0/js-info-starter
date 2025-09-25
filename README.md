@@ -50,4 +50,4 @@ git push
 - Write tiny assertions (`console.assert`) to self-check tasks.
 - Commit small and often. Name commits like `feat`, `fix`, or `chore`.
 
-Happy hacking! 🚀
+Happy hacking to me! 🚀🚀🚀🚀🚀🚀🚀🚀
