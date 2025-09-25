@@ -1,0 +1,10 @@
+{
+  "name": "js-info-starter",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "start": "npx http-server -c-1 -p 5173 .",
+    "start:lite": "npx live-server --port=5173 --no-css-inject --wait=100 ."
+  },
+  "devDependencies": {}
+}
