@@ -1,6 +1,6 @@
 # js-info-starter
 
-A clean starter repo for your **javascript.info** practice — exercises and small projects.
+A clean starter repo for **javascript.info** practice — exercises and small projects.
 
 ## What's inside
 - `exercises/` — small tasks mapped to chapters (01, 02, ...).
